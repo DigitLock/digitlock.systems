@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — DigitLock Mobile</title>
+<meta name="description" content="Support and feedback for DigitLock mobile apps and games.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <header>
+    <div class="logo">
+      <span class="logo-dot"></span>
+      <a href="/">DigitLock <span class="logo-sub">/ mobile</span></a>
+    </div>
+    <p class="tagline">Support and feedback</p>
+  </header>
+
+  <section class="prose">
+    <h1>Support</h1>
+    <div class="meta">Smiley Checkers</div>
+
+    <p>Found a bug, a wrong move, or have an idea? Write to <a class="email"></a>.</p>
+
+    <h2>For a bug report, please include</h2>
+    <ul>
+      <li>your phone model and system version;</li>
+      <li>what happened and what you expected; a screenshot helps a lot.</li>
+    </ul>
+
+    <h2>Which rules does the game use?</h2>
+    <p>Capturing is mandatory, men capture backwards too, and a king moves any distance along a diagonal.</p>
+
+    <h2>Where is my progress stored?</h2>
+    <p>Only on your device. It is not moved to a new phone, and deleting the app deletes it.</p>
+
+    <h2>Help the project</h2>
+    <p>The best help is a rating or a short review in the store, and telling us what you would like to see next.</p>
+  </section>
+
+  <footer>
+    <a href="/">Apps</a><a href="/privacy">Privacy</a><a href="/support">Support</a>
+    <div style="margin-top:12px">&copy; 2026 DigitLock</div>
+  </footer>
+
+</div>
+
+<script>
+  // Email set via JS to prevent Cloudflare email obfuscation
+  (function(){
+    var a=String.fromCharCode(64),m='digitlock'+a+'proton.me';
+    document.querySelectorAll('.email').forEach(function(e){e.href='mail'+'to:'+m;if(!e.dataset.keep)e.textContent=m;});
+  })();
+</script>
+
+</body>
+
+</html>
