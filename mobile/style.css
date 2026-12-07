@@ -244,6 +244,8 @@
   .prose{font-size:.975rem;font-weight:300;color:var(--text)}
   .prose h1{font-size:1.5rem;font-weight:500;margin-bottom:6px}
   .prose h2{font-size:1.05rem;font-weight:500;margin:32px 0 8px}
+  .prose h2.game{font-size:1.25rem;margin-top:40px;padding-top:24px;border-top:1px solid var(--border)}
+  .prose h3{font-size:.975rem;font-weight:500;margin:20px 0 6px}
   .prose p,.prose ul{margin-bottom:12px}
   .prose ul{padding-left:20px}
   .prose li{margin-bottom:4px}
